@@ -9,7 +9,7 @@
 
 Выглядит так:
 
-[<img src="preview.png">](life.png)
+[<img src="preview.png">](preview.png)
 
 Можно посмотреть, как [использовать шрифт](index.html).
 
